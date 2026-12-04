@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Carlos Zorrilla, desarrollador frontend">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0a0a0b"/>
+      <stop offset="1" stop-color="#0e1114"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 30) rotate(125) scale(430)">
+      <stop stop-color="#c8ff3d" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#c8ff3d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#ffffff" stroke-opacity="0.05" fill="none"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="23" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <rect x="64" y="54" width="9" height="9" rx="4.5" fill="#c8ff3d"/>
+  <text x="86" y="64" fill="#c8ff3d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="3">DESARROLLADOR FRONTEND · VENEZUELA</text>
+
+  <text x="62" y="166" fill="#f1f1ec" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2.5">Carlos Zorrilla</text>
+  <text x="64" y="214" fill="#92968f" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23">Interfaces que se sienten simples.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+    <rect x="862" y="96" width="274" height="132" rx="14" fill="#0b0d0f" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="886" y="128" fill="#6b6f69">// stack.ts</text>
+    <text x="886" y="156" fill="#c8ff3d">const</text>
+    <text x="932" y="156" fill="#c9ccc4">stack = [</text>
+    <text x="906" y="180" fill="#a9f0c4">"React"</text>
+    <text x="970" y="180" fill="#c9ccc4">,</text>
+    <text x="982" y="180" fill="#a9f0c4">"Next.js"</text>
+    <text x="906" y="204" fill="#a9f0c4">"TypeScript"</text>
+    <text x="886" y="228" fill="#c9ccc4">]</text>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+    <rect x="64" y="256" width="196" height="30" rx="15" fill="#c8ff3d" fill-opacity="0.1" stroke="#c8ff3d" stroke-opacity="0.35"/>
+    <circle cx="82" cy="271" r="4" fill="#c8ff3d"/>
+    <text x="94" y="275" fill="#c8ff3d" letter-spacing="1">OPEN TO WORK</text>
+
+    <text x="286" y="275" fill="#6b6f69" letter-spacing="1">REACT · NEXT.JS · TYPESCRIPT</text>
+  </g>
+
+  <text x="1136" y="275" text-anchor="end" fill="#6b6f69" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1">GMT−4</text>
+</svg>
