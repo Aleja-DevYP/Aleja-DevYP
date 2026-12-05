@@ -24,7 +24,6 @@ Desarrollador **frontend junior** en Venezuela. Construyo interfaces con React, 
 | **FarmaHumana** | E-commerce de farmacia con áreas de cliente, administración, despacho y analítica. **Líder de desarrollo frontend.** | `Next.js` `TypeScript` `Tailwind` `FastAPI` |
 | **[GIMA](https://github.com/Aleja-DevYP/gima-project)** | Panel administrativo de activos y mantenimiento. Mi parte: activos, mantenimiento, i18n y componentes. | `Next.js` `TypeScript` `Tailwind` |
 | **[StudyMate AI](https://github.com/Aleja-DevYP/Notebooklm-Tendencias)** | Interfaz de estudio con IA: chat con referencias, sidebar de materias y bloques de código. | `Next.js` `TypeScript` `Tailwind` |
-| **[GlobalMarket](https://github.com/Aleja-DevYP/GlobalMarket)** | Analítica de ventas sobre MongoDB Atlas: aggregations, Atlas Search y dashboard. | `MongoDB` `Aggregation` `Charts` |
 
 ---
 
@@ -82,7 +81,7 @@ I'm a **junior frontend developer** based in Venezuela. I build interfaces with 
 
 I'm a Computer Engineering student at UNEG, currently looking for my first junior frontend role (Venezuela or remote). I've also worked on the backend enough to understand what every interface decision costs.
 
-**Selected work:** [Minera Los Caballos](https://github.com/Aleja-DevYP/minera-los-caballos-inventario) (inventory system, Next.js + FastAPI) · **FarmaHumana** (pharmacy e-commerce, frontend lead) · [GIMA](https://github.com/Aleja-DevYP/gima-project) (admin panel, Next.js + TypeScript) · [StudyMate AI](https://github.com/Aleja-DevYP/Notebooklm-Tendencias) (study UI) · [GlobalMarket](https://github.com/Aleja-DevYP/GlobalMarket) (MongoDB analytics).
+**Selected work:** [Minera Los Caballos](https://github.com/Aleja-DevYP/minera-los-caballos-inventario) (inventory system, Next.js + FastAPI) · **FarmaHumana** (pharmacy e-commerce, frontend lead) · [GIMA](https://github.com/Aleja-DevYP/gima-project) (admin panel, Next.js + TypeScript) · [StudyMate AI](https://github.com/Aleja-DevYP/Notebooklm-Tendencias) (study UI).
 
 **Portfolio:** [aleja-devyp.github.io](https://aleja-devyp.github.io) · **Contact:** [GitHub](https://github.com/Aleja-DevYP)
 
